@@ -1,21 +1,55 @@
-# Kayfi Ajmi — Portfolio Website
+# Kayfi Ajmi: portfolio
 
-## Files
-- `index.html` — website content and sections
-- `style.css` — responsive design and animations
-- `app.js` — intro screen, mobile menu, scroll reveals
-- `assets/Kayfi_Ajmi_CV.pdf` — CV linked from the website
+Personal portfolio site with projects, education, skills and contact details.
+It is plain HTML, CSS and JavaScript with no build step.
+
+**Live site:** https://kayfiajmi00.github.io/Datheon_Full_Stack_Web_Development_Internship/
+
+## Features
+
+- Interactive CPU scheduler with first come first served, shortest job first and round robin. It follows the C code in [OS-Resource-Manager-Simulator](https://github.com/kayfiajmi00/OS-Resource-Manager-Simulator).
+- Project list with links to source code
+- Light and dark themes. The first visit follows the system setting.
+- Responsive layout, keyboard navigation and reduced motion support
+- Search and social sharing metadata
+
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page content |
+| `style.css` | Theme colors, layout and responsive rules |
+| `app.js` | Theme, menu, scheduler display and copy button |
+| `scheduler.js` | Scheduling algorithms |
+| `404.html` | Not found page |
+| `assets/` | CV, favicon and images |
+| `tests/` | Scheduler tests |
 
 ## Run locally
-1. Extract this folder.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` with Live Server (or open it directly in a browser).
-4. Keep `index.html`, `style.css`, `app.js`, and the `assets` folder together as shown.
 
-## Personal links included
+```bash
+git clone https://github.com/kayfiajmi00/Datheon_Full_Stack_Web_Development_Internship.git
+cd Datheon_Full_Stack_Web_Development_Internship
+```
+
+Open `index.html` in a browser, or use the Live Server extension in Visual Studio Code.
+
+## Checks
+
+The tests need Node.js 22 or later.
+
+```bash
+node --test tests/*.test.js
+npx html-validate@10 index.html 404.html
+```
+
+GitHub Actions runs both on every pull request.
+
+## Deployment
+
+GitHub Pages serves the root of the `main` branch. A merge to `main` updates the live site.
+
+## Contact
+
 - Email: kayfiajmi@gmail.com
-- Phone: +880 1577-195510
-- GitHub: https://github.com/kayfiajmi00
 - LinkedIn: https://linkedin.com/in/kayfi-ajmi-a5209a247
-
-Project descriptions are based on the supplied CV. Individual repository/demo links have not been added because exact public project URLs were not provided.
